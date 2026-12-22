@@ -9,10 +9,220 @@
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
+      <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <a class="header__logo" href="#" aria-label="На главную">&lt;/HTML&gt;</a>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="main">
+      <article class="card content-width">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-clear" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;start&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Первый этап знакомит с инструментами и основами веб-разработки: языками разметки, редактором кода, браузером.</p>
+          <p>Старт работы с новыми технологиями.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-muted" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;html&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>На начальном этапе изучают основы HTML и CSS, семантику и простые способы размещения контента.</p>
+          <p>Первые страницы дают основу для дальнейшей вёрстки.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-vivid" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;grid&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Flexbox и Grid позволяют точнее управлять расположением элементов и отступами.</p>
+          <p>Для сложной задачи полезно разделить макет на небольшие части.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-cold" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;access&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Доступность интерфейса и осмысленная структура делают сайт удобным для пользователей.</p>
+          <p>Проверка состояний и фокуса помогает заметить ошибки.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-dramatic" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;git&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Практика с формами, псевдоклассами и Git показывает роль аккуратного кода.</p>
+          <p>Понятные имена и порядок в файлах упрощают совместную разработку.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-warm" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;media&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Адаптивная вёрстка учитывает разные размеры экранов и предпочтения пользователей.</p>
+          <p>CSS-переменные и медиазапросы помогают поддерживать разные темы.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-soft" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;check&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Тестирование на промежуточных разрешениях помогает обнаружить проблемы, не заметные в статичном макете.</p>
+          <p>Размеры, сетки и изображения стоит проверять вместе.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-width">
+        <h2 class="card__title">«Сейчас и здесь»</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image filter-dim" src="./images/camper.svg" alt="Пиксельный кемпер на фоне ночного неба и деревьев" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/tag&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>Переходы, трансформации, анимации и векторная графика добавляют интерфейсу интерактивность.</p>
+          <p>Следующий этап — программирование поведения страницы на JavaScript.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M10 6h6v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7V9h3Zm3 3v3h-3v5h3v3h3v3h3v1h2v-3h3v-3h3v-6h-3V9h-3v3h-5V9Z" fill="var(--contour-color)" fill-rule="evenodd"/>
+                <path class="main-body" d="M13 9h3v3h5V9h3v3h3v6h-3v3h-3v3h-2v-1h-3v-3h-3v-3h-3v-5h3Z" fill="transparent"/>
+                <path class="core" d="M16 15h6v5h-3v3h-1v-3h-2Z" fill="transparent"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M0 8h3v3H0zm3 16h3v3H3zm15-24h3v3h-3zm18 8h3v3h-3zm-3 16h3v3h-3zM18 33h3v3h-3z"/>
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <button type="button" class="button save-button" onclick="document.getElementById('save-dialog').showModal()" aria-controls="save-dialog">
+        <svg class="button__disk" aria-hidden="true" viewBox="0 0 39 39"><use href="./svg/floppy.svg#floppy"/></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog id="save-dialog" class="save-dialog" aria-labelledby="save-dialog-title">
+      <svg class="save-dialog__disk" aria-hidden="true" viewBox="0 0 39 39"><use href="./svg/floppy.svg#floppy"/></svg>
+      <p class="save-dialog__text" id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button type="submit" class="button save-dialog__button" autofocus><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
