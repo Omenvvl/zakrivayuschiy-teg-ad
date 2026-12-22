@@ -224,14 +224,30 @@
   text-transform: uppercase;
 }
 
-.filter-muted { filter: grayscale(.65); }
-.filter-warm { filter: sepia(.7); }
-.filter-vivid { filter: saturate(1.7); }
-.filter-cold { filter: hue-rotate(70deg); }
-.filter-soft { filter: blur(1.4px); }
-.filter-dramatic { filter: invert(.35) hue-rotate(25deg); }
-.filter-dim { filter: brightness(.7) saturate(1.7) hue-rotate(35deg); }
-.filter-clear { filter: none; }
+.filter-muted {
+  filter: grayscale(.65);
+}
+.filter-warm {
+  filter: sepia(.7);
+}
+.filter-vivid {
+  filter: saturate(1.7);
+}
+.filter-cold {
+  filter: hue-rotate(70deg);
+}
+.filter-soft {
+  filter: blur(1.4px);
+}
+.filter-dramatic {
+  filter: invert(.35) hue-rotate(25deg);
+}
+.filter-dim {
+  filter: brightness(.7) saturate(1.7) hue-rotate(35deg);
+}
+.filter-clear {
+  filter: none;
+}
 
 @media (width <= 375px) {
   .save-button {
